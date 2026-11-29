@@ -1,0 +1,21 @@
+{
+    "schema_version":  1,
+    "project":  "scene-01",
+    "created_utc":  "2026-11-29T13:03:21.9704405Z",
+    "files":  [
+                  {
+                      "path":  "ARTEM illustrator-01.svg",
+                      "bytes":  327078,
+                      "sha256":  "5c657290a260fb3ca4e59a16c2061c509c3743ee3c7133d461f7d31402feb0c8",
+                      "download_url":  "https://raw.githubusercontent.com/kventinaukr-debug/arena-assets/main/projects/scene-01-20261129-150321-f8c081/ARTEM%20illustrator-01.svg",
+                      "pages_url":  "https://kventinaukr-debug.github.io/arena-assets/projects/scene-01-20261129-150321-f8c081/ARTEM%20illustrator-01.svg"
+                  },
+                  {
+                      "path":  "neznakomec illustrator-01.svg",
+                      "bytes":  556545,
+                      "sha256":  "1626ddc35a0ccf771b27f8b15e2067393784dcfec1451caebf372b0553c801fe",
+                      "download_url":  "https://raw.githubusercontent.com/kventinaukr-debug/arena-assets/main/projects/scene-01-20261129-150321-f8c081/neznakomec%20illustrator-01.svg",
+                      "pages_url":  "https://kventinaukr-debug.github.io/arena-assets/projects/scene-01-20261129-150321-f8c081/neznakomec%20illustrator-01.svg"
+                  }
+              ]
+}
