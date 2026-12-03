@@ -1,0 +1,14 @@
+{
+    "schema_version":  1,
+    "project":  "scene-01",
+    "created_utc":  "2026-12-03T17:32:52.1053490Z",
+    "files":  [
+                  {
+                      "path":  "winter-character-01.svg",
+                      "bytes":  19005,
+                      "sha256":  "52bde08f04b60c4bc9b42259854e5ba2c15f9a25998b812fd120b1dd80a935a5",
+                      "download_url":  "https://raw.githubusercontent.com/kventinaukr-debug/arena-assets/main/projects/scene-01-20261203-193251-2f2602/winter-character-01.svg",
+                      "pages_url":  "https://kventinaukr-debug.github.io/arena-assets/projects/scene-01-20261203-193251-2f2602/winter-character-01.svg"
+                  }
+              ]
+}
