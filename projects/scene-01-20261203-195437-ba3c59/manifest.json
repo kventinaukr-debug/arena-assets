@@ -1,0 +1,14 @@
+{
+    "schema_version":  1,
+    "project":  "scene-01",
+    "created_utc":  "2026-12-03T17:54:37.4869901Z",
+    "files":  [
+                  {
+                      "path":  "field-journal-character.svg",
+                      "bytes":  5723,
+                      "sha256":  "df71ecd0b1977107c62b38754e7e68a3349c0861e114cf5df26816ce562de93a",
+                      "download_url":  "https://raw.githubusercontent.com/kventinaukr-debug/arena-assets/main/projects/scene-01-20261203-195437-ba3c59/field-journal-character.svg",
+                      "pages_url":  "https://kventinaukr-debug.github.io/arena-assets/projects/scene-01-20261203-195437-ba3c59/field-journal-character.svg"
+                  }
+              ]
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="600" height="1000" viewBox="10 10 300 500" stroke="#242B2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+<title id="title">Field journal character</title>
+<g id="pelvis" inkscape:groupmode="layer" inkscape:label="Pelvis" transform="translate(161 283)">
+    <g id="thigh-r" inkscape:groupmode="layer" inkscape:label="Right thigh" transform="translate(-21 14)">
+    <g id="shin-r" inkscape:groupmode="layer" inkscape:label="Right shin" transform="translate(-5 75)">
+    <g id="boot-r" inkscape:groupmode="layer" inkscape:label="Right boot" transform="translate(-4 71)">
+    <g transform="translate(-131 -443)"><path fill="#514139" d="M116 433H144L145 466Q131 475 100 471L101 462 114 453Z"/></g>
+  </g>
+    <g transform="translate(-135 -372)"><path fill="#39424A" d="M118 364Q132 356 150 365L146 445Q131 452 115 444Z"/></g>
+  </g>
+    <g transform="translate(-140 -297)"><path fill="#39424A" d="M116 281Q135 272 160 286L151 375Q133 381 117 374Z"/></g>
+  </g>
+    <g id="thigh-l" inkscape:groupmode="layer" inkscape:label="Left thigh" transform="translate(21 14)">
+    <g id="shin-l" inkscape:groupmode="layer" inkscape:label="Left shin" transform="translate(5 73)">
+    <g id="boot-l" inkscape:groupmode="layer" inkscape:label="Left boot" transform="translate(6 73)">
+    <g transform="translate(-193 -443)"><path fill="#514139" d="M178 433H207L210 455 223 463 224 474Q195 478 178 470Z"/></g>
+  </g>
+    <g transform="translate(-187 -370)"><path fill="#39424A" d="M171 363Q189 355 203 362L209 446Q192 452 177 445Z"/></g>
+  </g>
+    <g transform="translate(-182 -297)"><path fill="#39424A" d="M160 284Q182 273 204 281L205 373Q188 380 170 374Z"/></g>
+  </g>
+    <g transform="translate(-161 -283)"><path fill="#353D44" d="M115 260H203L205 298Q162 323 115 298Z"/></g>
+  </g>
+<g id="torso" inkscape:groupmode="layer" inkscape:label="Upper body" transform="translate(160 277)">
+    
+    <g id="upper-arm-r" inkscape:groupmode="layer" inkscape:label="Right upper arm" transform="translate(-48 -124)">
+    <g id="forearm-r" inkscape:groupmode="layer" inkscape:label="Right forearm" transform="translate(-11 63)">
+    <g id="hand-r" inkscape:groupmode="layer" inkscape:label="Right hand" transform="translate(-6 56)">
+    <g transform="translate(-95 -272)"><path fill="#D4A384" d="M84 266H106L106 285Q104 300 96 304 86 306 83 296L82 280Z"/></g>
+  </g>
+    <g transform="translate(-101 -216)"><path fill="#57634F" d="M86 206Q101 199 116 208L109 270Q96 279 81 273Z"/></g>
+  </g>
+    <g transform="translate(-112 -153)"><path fill="#68745E" d="M99 144Q110 132 125 141L117 217Q101 224 86 216Z"/></g>
+  </g>
+    <g id="upper-arm-l" inkscape:groupmode="layer" inkscape:label="Left upper arm" transform="translate(45 -126)">
+    <g id="forearm-l" inkscape:groupmode="layer" inkscape:label="Left forearm" transform="translate(16 62)">
+    <g id="hand-l" inkscape:groupmode="layer" inkscape:label="Left hand" transform="translate(8 57)">
+    <g transform="translate(-229 -270)"><path fill="#D4A384" d="M217 264H240L242 286Q241 299 232 303 221 303 218 292L216 279Z"/></g>
+  </g>
+    <g transform="translate(-221 -213)"><path fill="#57634F" d="M207 204Q221 197 235 204L244 272Q230 278 216 273Z"/></g>
+  </g>
+    <g transform="translate(-205 -151)"><path fill="#68745E" d="M191 138Q208 133 222 146L236 212Q224 222 207 216Z"/></g>
+  </g>
+    <g id="neck" inkscape:groupmode="layer" inkscape:label="Neck" transform="translate(-2 -148)">
+    <g transform="translate(-158 -129)"><path fill="#BB886F" d="M142 105H173L177 139 160 154 140 137Z"/></g>
+  </g>
+    <g id="coat" inkscape:groupmode="layer" inkscape:label="Coat and collar" transform="translate(-1 -102)">
+    <g transform="translate(-159 -175)"><path fill="#68745E" d="M106 144 141 128 160 145 176 128 210 143 204 218 215 287Q161 302 105 288L111 217Z"/><path fill="#323A38" d="M138 139 160 147 177 137 164 202Z" stroke="none"/><path fill="#7F896F" d="M141 127 160 148 142 171 124 136Z"/><path fill="#7F896F" d="M176 127 160 148 176 168 191 135Z"/><path fill="none" stroke="#242B2D" d="M160 155 163 290M119 243l25 5m31 0 22-6"/></g>
+  </g>
+    <g id="strap" inkscape:groupmode="layer" inkscape:label="Satchel strap" transform="translate(-35 -137)">
+    <g transform="translate(-125 -140)"><path fill="#6D5442" d="M117 140 127 136 201 247 192 254Z"/></g>
+  </g>
+    <g id="bag" inkscape:groupmode="layer" inkscape:label="Satchel" transform="translate(38 -28)">
+    <g transform="translate(-198 -249)"><path fill="#664D3B" d="M183 247 220 244 227 293 186 301Z"/><path fill="#84634A" d="M182 247 220 243 224 269 185 274Z"/></g>
+  </g>
+    <g id="head" inkscape:groupmode="layer" inkscape:label="Head" transform="translate(-2 -159)">
+    <g transform="translate(-158 -118)"><path fill="#D4A384" d="M134 63Q155 46 179 61L187 78 183 105 165 122 145 115 135 105Q123 106 124 94L129 89Z"/></g>
+    <g id="hair" inkscape:groupmode="layer" inkscape:label="Hair" transform="translate(-7 -54)">
+    <g transform="translate(-151 -64)"><path fill="#353236" d="M129 94 123 75 127 52 147 39 172 40 190 55 193 76 181 69 166 59 151 74 153 62 137 80 137 97Z"/><path fill="#49424A" d="M131 56 148 44 168 45 150 56Z" stroke="none"/></g>
+  </g>
+    <g id="expression" inkscape:groupmode="layer" inkscape:label="Eyes, nose and mouth" transform="translate(4 -28)">
+    <g transform="translate(-162 -90)"><circle cx="152" cy="88" r="2.5" fill="#242B2D" stroke="none"/><circle cx="173" cy="85" r="2.5" fill="#242B2D" stroke="none"/><path fill="none" stroke="#62483E" d="m148 81 8-2m13-1 7 1m-11 9 4 9-5 1m-9 7q8 5 15-2"/></g>
+  </g>
+  </g>
+  </g>
+</svg>
